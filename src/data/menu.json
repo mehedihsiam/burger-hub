@@ -1,0 +1,175 @@
+{
+  "Smash Burgers": [
+    {
+      "name": "Signature Smash",
+      "single": 6.49,
+      "double": 8.49,
+      "desc": "Classic smash with melted cheese & hub sauce",
+      "tags": []
+    },
+    {
+      "name": "Signature Hot",
+      "single": 6.49,
+      "double": 8.49,
+      "desc": "With Jalapenos",
+      "tags": ["HOT"]
+    },
+    {
+      "name": "Signature Deluxe",
+      "single": 6.99,
+      "double": 8.99,
+      "desc": "With Runny Egg",
+      "tags": []
+    },
+    {
+      "name": "Magic Onion Smash",
+      "single": 6.49,
+      "double": 8.49,
+      "desc": "With Hub Special Onion Sauce",
+      "tags": []
+    },
+    {
+      "name": "RODEO Smash",
+      "single": 6.49,
+      "double": 8.49,
+      "desc": "With Ketchup and Mustard",
+      "tags": []
+    },
+    {
+      "name": "BBQ Smash Burger",
+      "single": 6.99,
+      "double": 8.99,
+      "desc": "With BBQ Sauce and Halal Rasher",
+      "tags": []
+    },
+    {
+      "name": "Hopper Smash",
+      "single": 6.99,
+      "double": 8.99,
+      "desc": "With Grilled Tomato, Fresh Onion, Ketchup & Mayonnaise, Buttered Seeded Bun",
+      "tags": ["NEW"]
+    }
+  ],
+  "Chicken Burgers": [
+    {
+      "name": "Chicken Stinger",
+      "single": 6.49,
+      "double": null,
+      "desc": "Crispy fried chicken fillet",
+      "tags": []
+    },
+    {
+      "name": "Chicken Zinger",
+      "single": 6.49,
+      "double": null,
+      "desc": "Spicy crispy fried chicken fillet",
+      "tags": ["HOT"]
+    },
+    {
+      "name": "Chicken Hasd'Up",
+      "single": 6.49,
+      "double": null,
+      "desc": "With Hash Brown",
+      "tags": []
+    },
+    {
+      "name": "Buttermilk Chicken",
+      "single": 6.49,
+      "double": null,
+      "desc": "Classic buttermilk fried chicken",
+      "tags": []
+    },
+    {
+      "name": "Chicken Smoke Hub",
+      "single": 6.99,
+      "double": null,
+      "desc": "With BBQ Sauce and Halal Rasher and Fried Onion",
+      "tags": ["NEW"]
+    }
+  ],
+  "Fish & Veggie": [
+    {
+      "name": "Deep Blue Fish Burger",
+      "single": 6.99,
+      "double": null,
+      "desc": "Served with Fish",
+      "tags": []
+    },
+    {
+      "name": "Veggie Deluxe",
+      "single": 6.99,
+      "double": null,
+      "desc": "Plant-based patty with fresh veggies",
+      "tags": []
+    },
+    {
+      "name": "Spicy Bean Burger",
+      "single": 6.99,
+      "double": null,
+      "desc": "Spicy bean patty",
+      "tags": []
+    }
+  ],
+  "Munch Boxes": [
+    {
+      "name": "Munch Box",
+      "single": 12.99,
+      "double": 14.99,
+      "desc": "Signature Smash Burger + Hot Wings + Spicy Bites + Chicken Bites + Fries + Onion Rings + Mozzarella Sticks",
+      "tags": []
+    },
+    {
+      "name": "Munch Box (Large)",
+      "single": 19.99,
+      "double": 20.49,
+      "desc": "Bigger portions for bigger appetites",
+      "tags": []
+    },
+    {
+      "name": "Duo Munch Box",
+      "single": 19.99,
+      "double": null,
+      "desc": "Signature Smash Burger + Buttermilk Chicken Burger + Hot Wings + Fries + Mac & Cheese Bites + Sauce Drinks",
+      "tags": ["NEW"]
+    },
+    {
+      "name": "Hopper Munch Box",
+      "single": 19.99,
+      "double": 24.49,
+      "desc": "The ultimate Hopper experience",
+      "tags": []
+    }
+  ],
+  "Loaded Fries": [
+    {
+      "name": "Drip Loaded Fries",
+      "single": 5.49,
+      "double": null,
+      "desc": "Smothered in cheese and hub sauce",
+      "tags": []
+    },
+    {
+      "name": "Loaded Fries (Chicken)",
+      "single": 7.49,
+      "double": null,
+      "desc": "With chopped chicken tenders",
+      "tags": []
+    },
+    {
+      "name": "Loaded Fries (Beef)",
+      "single": 7.49,
+      "double": null,
+      "desc": "With chopped smash patty",
+      "tags": []
+    }
+  ],
+  "Extras": [
+    {
+      "name": "Mix Donner Wrap",
+      "single": 4.49,
+      "double": null,
+      "desc": "Donner meat in a fresh wrap",
+      "tags": []
+    }
+  ]
+}
